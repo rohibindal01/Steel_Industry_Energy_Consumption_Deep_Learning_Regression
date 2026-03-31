@@ -106,19 +106,6 @@ Raw CSV
 
 ---
 
-## 📈 Sample Results
-
-| Metric | Value |
-|--------|-------|
-| RMSE   | ~X.XX kWh |
-| MAE    | ~X.XX kWh |
-| R²     | ~0.XX     |
-| MAPE   | ~X.XX %   |
-
-> Exact values depend on random seed and dataset version. Run the script to reproduce.
-
----
-
 ## 🖼️ Output Plots
 
 | File | Description |
@@ -170,9 +157,3 @@ pip install torch pandas scikit-learn matplotlib seaborn kaggle numpy
 > Sathishkumar V E, Jangwoo Park, and Yongyun Cho.  
 > "Using data mining techniques for day ahead electrical power consumption forecasting."  
 > *Alexandria Engineering Journal*, 2021.
-
----
-
-## 📝 License
-
-MIT License — free to use, modify, and distribute.
